@@ -29,8 +29,11 @@ I build and secure production cloud platforms on AWS: DevSecOps pipelines, ECS F
 
 ## 📫 Connect
 
-- **LinkedIn:** [linkedin.com/in/siva-j](https://www.linkedin.com/in/siva-j)
-- **Email:** sivajegathesan97@gmail.com
-- **Location:** Chennai, India
+- 🌐 **Portfolio:** [sivasiva1997.github.io](https://sivasiva1997.github.io)
+- 💼 **LinkedIn:** [linkedin.com/in/siva-j](https://www.linkedin.com/in/siva-j)
+- 🐙 **GitHub:** [github.com/sivasiva1997](https://github.com/sivasiva1997)
+- 💬 **WhatsApp:** [+91 70946 10481](https://wa.me/917094610481)
+- 📧 **Email:** [sivajegathesan97@gmail.com](mailto:sivajegathesan97@gmail.com)
+- 📍 **Location:** Chennai, India
 
 > Open to Senior DevOps / Cloud Security / DevSecOps opportunities. Let's build secure, cost-efficient cloud platforms.
